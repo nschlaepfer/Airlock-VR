@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "_default",
+  "rev": 1,
+  "base": null,
+  "evidence": "Build 98's tuned hands as plain Touch emulation: the gesture table, thresholds and assists Alyx has played with since Build 96 (the selector pinch) and Build 93 (the throw assist), with no gun curl and no Alyx helper. No catch assist: it was measured on Alyx's gravity gloves (packages/alyx). Each game's own Touch binding decides what a gesture does. Primary is A (right) / X (left), secondary B / Y; selector is the stick click on the weapon hand only.",
+  "match": { "steamApp": [] },
+  "weaponHand": "game",
+  "gestures": {
+    "left": {
+      "indexPinch": "trigger",
+      "middlePinch": "secondary",
+      "ringPinch": "primary",
+      "littlePinch": "menu",
+      "thumbToPalm": "stickClick",
+      "fingersCurl": "grip",
+      "thumbOnIndex": "stick"
+    },
+    "right": {
+      "indexPinch": "trigger",
+      "middlePinch": "secondary",
+      "ringPinch": "primary",
+      "littlePinch": "selector",
+      "thumbToPalm": "stickClick",
+      "fingersCurl": "grip",
+      "thumbOnIndex": "stick"
+    }
+  },
+  "triggers": { "weapon": ["pinch"], "offhand": ["pinch"] },
+  "thresholds": {
+    "pinchClosedMm": 25,
+    "pinchOpenMm": 50,
+    "curlClosedMm": 25,
+    "curlOpenMm": 70,
+    "dwellMs": 60,
+    "gripGraceMs": 80,
+    "stickArmMs": 100,
+    "stickRangeMm": 25,
+    "deadzone": 0.2,
+    "inventoryGraceMs": 150
+  },
+  "assists": {
+    "throw": { "windowS": 0.2, "holdS": 0.1, "minPeak": 1.2, "minGain": 1.25 },
+    "aimHold": true,
+    "poseFilter": true,
+    "catch": null
+  },
+  "helpers": [],
+  "pose": { "gripRotDeg": null, "gripPosM": null },
+  "doors": {
+    "openvr": { "controllerType": null, "bindingFile": null, "skeleton": "full", "reportGameHz": null },
+    "openxr": { "hands": "off", "gripPitchDeg": null, "aimPitchDeg": null }
+  }
+}

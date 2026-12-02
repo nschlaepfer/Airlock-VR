@@ -1,0 +1,82 @@
+{
+  "authoring": "Original parameterized glove surface authored locally in isolated Blender5.0.1 factory-startup background processes. Live Blender MCP was unavailable; no user live scene or existing file was altered. No external mesh/library/cloud generation used for geometry.",
+  "source_license": "Original contribution to existing MIT repository; black-glove icon used as visual style reference only.",
+  "reference_icon": "installer/App/Glovebox/Assets.xcassets/Glove.imageset/glove@2x.png",
+  "reference_icon_sha256": "5dc3eb7aa12baff9ed00a8b624a00a2b4039eaeb22ff58bb04d7695b1160f4d5",
+  "shipping_resource_whitelist": [
+    "StartupGloveRight.usdz",
+    "StartupGloveLeft.usdz",
+    "startup-glove-rig-v1.json"
+  ],
+  "authoring_only": [
+    "StartupGloves.blend",
+    "build_startup_gloves.py",
+    "validate_startup_gloves.py",
+    "qa_startup_gloves.py"
+  ],
+  "skin_contract": {
+    "joints": 25,
+    "semantic_order": "exact full USD joint path/order and semantic leaf names in startup-glove-rig-v1.json",
+    "units": "meters",
+    "upAxis": "Y",
+    "right": "index+X,little-X,fingers+Y,inward palm+Z",
+    "left": "baked X mirror; no runtime negative scale",
+    "binds": "globalBindTransforms are column-major16 floats for native column-vector transforms; parentIndices explicit; canonicalPositions in model coordinates",
+    "leaves": "directionChild index; -1 means continue leafDirectionParent\u2192tip vector. wrist aims at middleFingerKnuckle.",
+    "weights": "Connected-surface influence smoothing10iterations; normalized up to4 influences. Rest topology remains one watertight surface perhand.",
+    "uvs": "Authored deterministic metric face charts with0.06m tile size; tiled fine-grain material, repeated wrapping.",
+    "retargeting": "Native worker derives live/reference frames from observed joint positions and applies bind-reference correction; do not copy raw ARKit orientations into Blender bone rolls."
+  },
+  "textures": {
+    "basecolor": "Parent-generated AI PNG, sRGB",
+    "roughness": "Parent-generated AI PNG, scalarR NonColor/raw with0.72 authored scale",
+    "material": "Metallic0, roughness texture, modest0.14clearcoat/0.24coatroughness; artistic icon-like finish, not measured PBR calibration.",
+    "embedded_bytes_match_sources": true,
+    "provenance": "generation-prompts.json and texture-validation.json owned by root."
+  },
+  "limits": [
+    "No physical headset fit or runtime performance observation.",
+    "These are startup glove assets, not modifications to Alyx world meshes or hand physics.",
+    "No original model downloads or external asset licensing dependencies.",
+    "No assertion of collision-free arbitrary hand poses."
+  ],
+  "schema": 1,
+  "files": {
+    "StartupGloveRight.usdz": {
+      "bytes": 7309342,
+      "sha256": "aed487d8d92c40c1e05d67c0ffc733247b588b3d74bd130190420268e60fceff"
+    },
+    "StartupGloveLeft.usdz": {
+      "bytes": 7309194,
+      "sha256": "0c467af0adf8aa2ea919ba54fbf23f72fd2084a1c6b2ada9a79180e8c258b1fc"
+    },
+    "StartupGloves.blend": {
+      "bytes": 7356863,
+      "sha256": "b4f068c8277538c384bed26274d1721c632733250329c218eed327b6b0af938c"
+    },
+    "startup-glove-rig-v1.json": {
+      "bytes": 35574,
+      "sha256": "19ed76299c2dae38aea3fe20a0c83cd585910d2c17635a1b9c6f9001bf9b9469"
+    },
+    "build_startup_gloves.py": {
+      "bytes": 20670,
+      "sha256": "90633ec8a8cf716212c3b1a011e277453a699e1ad7275c5aeca8cdcebc97ab7f"
+    },
+    "validate_startup_gloves.py": {
+      "bytes": 4721,
+      "sha256": "5ef42be8b6b0429a4736fc722e99289d8032fe9fe682747337a5e909870601e1"
+    },
+    "qa_startup_gloves.py": {
+      "bytes": 3096,
+      "sha256": "e234e9b70d7836d08b145b3a8223d590d9bbc4ef3ddb05689caf04efae5c9eb9"
+    },
+    "black-glove-basecolor-v1.png": {
+      "bytes": 2784720,
+      "sha256": "d46f39dcfe03bf9bc7261af7101a1087068dc7305282340eee174679ec6be22e"
+    },
+    "black-glove-roughness-v1.png": {
+      "bytes": 2828400,
+      "sha256": "004fdc9ef0a448558b3b168069f1f522f4081772e537592df839152c27d7f48c"
+    }
+  }
+}

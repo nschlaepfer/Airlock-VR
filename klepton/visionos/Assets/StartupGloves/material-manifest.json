@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Glovebox inspired black glove material v1",
+  "created_at": "2026-10-14T01:43:32.781076+00:00",
+  "generated_with": "built-in image_gen",
+  "albedo": {
+    "file": "black-glove-basecolor-v1.png",
+    "color_space": "sRGB"
+  },
+  "roughness": {
+    "file": "black-glove-roughness-v1.png",
+    "color_space": "linear data",
+    "scalar_channel": "red",
+    "preview_scale_suggestion": 0.7,
+    "scale_not_physically_calibrated": true
+  },
+  "metallic": 0,
+  "normal_map": null,
+  "prompt_file": "generation-prompts.json",
+  "validation_file": "texture-validation.json",
+  "surface_reference": "OriginalGlovebox blackglove icon; newAI material texture, no existing3Dmodel reused",
+  "status": "generated_art_assets; rig/material integration and3D/headset QA pending"
+}

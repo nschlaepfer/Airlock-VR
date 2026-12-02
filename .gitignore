@@ -1,0 +1,20 @@
+build/
+__pycache__/
+*.pyc
+.DS_Store
+.build/
+*.xcodeproj/xcuserdata/
+/kit/
+/glovebox-kit/
+/glovebox-kit.zip
+node_modules/
+/src
+/sessions/
+
+# Local device sessions and signing material
+/logs/
+/sdb.html
+*.mobileprovision
+*.p12
+*.p8
+*.mobiledevicepairing

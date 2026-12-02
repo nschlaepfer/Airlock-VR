@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "id": "_default-shooter",
+  "rev": 1,
+  "base": "_default",
+  "evidence": "_default plus gun curl on the weapon hand, delivered as the trigger itself (the game's own trigger binding fires) with the aim hold on the published pose. The recognizer is Alyx's (Build 97: 22 ms curl to shot, 0.6 degrees median gun turn, no false shots), without the optical-fire helper.",
+  "triggers": { "weapon": ["pinch", "gunCurl"], "offhand": ["pinch"] }
+}

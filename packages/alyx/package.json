@@ -1,0 +1,37 @@
+{
+  "id": "alyx",
+  "game": "Half-Life: Alyx",
+  "app_name": "Airlock",
+  "icon": "icon/",
+  "steam": {
+    "app": 546560,
+    "depots": { "content": 546561, "linux-arm64": 546564 },
+    "build": 25487405,
+    "manifests": { "546561": "1436897171613240821", "546564": "9198205754520568813" },
+    "mac_download": [
+      "game/bin/linuxsteamrtarm64/",
+      "game/hlvr/bin/linuxsteamrtarm64/",
+      "game/core/shaders_vulkan_",
+      "game/hlvr/shaders_vulkan_"
+    ],
+    "headset_download": "everything except the x86-64 and Windows binaries (the launcher's GameProfile.halfLifeAlyx)"
+  },
+  "runtime_debs": "runtime-debs.json",
+  "defaults": {
+    "env": "defaults/DEMO.txt",
+    "convars": "defaults/app-convars.lua",
+    "fidelity": "defaults/vr_fidelity_fixed_1.0.csv",
+    "video": "defaults/video2-visionpro-demo.txt",
+    "purpose_strings": "defaults/purpose-strings.plist",
+    "texture_max": 2048,
+    "texture_pool_mb": 2560,
+    "texture_bias_min": 1.0,
+    "device_info": "defaults/device-info.json"
+  },
+  "pipelines": "pipelines/",
+  "requires": {
+    "headset": "Apple Vision Pro (tested on M5 and M2)",
+    "controllers": "PlayStation VR2 Sense controllers, or bare hands in a hand-enabled build",
+    "developer_program": "a free Apple Account or the paid program (free teams get the Increased Memory Limit the game needs; a free install lasts 7 days, a paid one a year)"
+  }
+}

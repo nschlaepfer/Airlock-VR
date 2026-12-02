@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fallout4vr",
+  "rev": 1,
+  "base": "_default-shooter",
+  "evidence": "Fallout 4 VR (Steam 611660), legacy OpenVR input (GetControllerState, no action manifest), Touch layout. The supported part of docs/FALLOUT4VR.md section 6.5's draft: _default-shooter's table (index pinch the trigger, ring pinch A/X, left little pinch Menu, right little pinch the stick-click selector, curl the grip, thumb on the index the stick) with the gun curl as the right trigger and no Alyx helper. Weapon hand right: the game never calls SetDominantHand. Interim until the cross-hand route lands: the middle pinches press B/Y (right B is VATS). Everything else in the draft (legacy-input and HMD identity knobs, haptics, game settings, per-finger pulse and route tables, the Pip-Boy tap, grip masks, stick options, teleport, pose offsets, fingers, scorecard rows) is listed with its milestone in packages/fallout4vr/PROPOSALS.md. Sources: the game's Help screens (xrizer#365), bethesda.net launch tips, HANDS_GOAL Build 97. Untested in the game: step 11 builds it per UI mode from step 5's log.",
+  "match": { "steamApp": [611660] },
+  "weaponHand": "right",
+  "triggers": { "weapon": ["pinch", "gunCurl"], "offhand": ["pinch"] },
+  "thresholds": {
+    "pinchClosedMm": 25,
+    "pinchOpenMm": 50,
+    "dwellMs": 60,
+    "stickRangeMm": 25,
+    "deadzone": 0.2
+  },
+  "assists": {
+    "throw": { "windowS": 0.2, "holdS": 0.1, "minPeak": 1.2 },
+    "aimHold": true
+  },
+  "helpers": [],
+  "doors": {
+    "openvr": { "controllerType": "oculus_touch", "bindingFile": null, "skeleton": "off", "reportGameHz": null },
+    "openxr": { "hands": "off" }
+  }
+}

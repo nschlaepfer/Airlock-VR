@@ -1,0 +1,66 @@
+{
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "name": "black-glove-basecolor-v1.png",
+      "sha256": "d46f39dcfe03bf9bc7261af7101a1087068dc7305282340eee174679ec6be22e",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "rgb_min": [
+        17.0,
+        16.0,
+        17.0
+      ],
+      "rgb_mean": [
+        33.14299774169922,
+        33.01279830932617,
+        32.53689956665039
+      ],
+      "rgb_max": [
+        58.0,
+        58.0,
+        57.0
+      ],
+      "max_channel_difference": 5.0,
+      "mean_horizontal_wrap_difference": 3.956937789916992,
+      "mean_vertical_wrap_difference": 3.8056883811950684,
+      "mean_adjacent_horizontal_difference": 3.431204080581665
+    },
+    {
+      "name": "black-glove-roughness-v1.png",
+      "sha256": "004fdc9ef0a448558b3b168069f1f522f4081772e537592df839152c27d7f48c",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "rgb_min": [
+        90.0,
+        89.0,
+        91.0
+      ],
+      "rgb_mean": [
+        111.86295318603516,
+        111.78365325927734,
+        112.09760284423828
+      ],
+      "rgb_max": [
+        137.0,
+        137.0,
+        136.0
+      ],
+      "max_channel_difference": 6.0,
+      "mean_horizontal_wrap_difference": 4.505316257476807,
+      "mean_vertical_wrap_difference": 4.619351387023926,
+      "mean_adjacent_horizontal_difference": 3.5803754329681396
+    }
+  ],
+  "pixel_changes_after_generation": false,
+  "generated_tileability": "Requested and visually inspected; edge measurements reported, exact seamlessness not assumed. Validate on3Dmodel.",
+  "roughness_handling": "Use as linear data. Generated brightness may differ from prompt; tune material scalar only after3Drender inspection.",
+  "albedo_handling": "Use as sRGB color; geometry/material lighting provides highlights.",
+  "state": "AItexture assets saved; nativeglove integration and physical display pending."
+}

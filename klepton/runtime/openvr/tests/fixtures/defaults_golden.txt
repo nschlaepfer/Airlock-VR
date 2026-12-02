@@ -1,0 +1,366 @@
+init 0
+event after init: type 100 device 0 age 0 data 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+event after init: type 100 device 1 age 0 data 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+event after init: type 100 device 2 age 0 data 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+events after init: 3
+prop 0 1000 string err 0 n 8 'klepton'
+prop 0 1001 string err 0 n 17 'Apple Vision Pro'
+prop 0 1002 string err 0 n 14 'AVP-KLEPTON-0'
+prop 0 1003 string err 0 n 12 'generic_hmd'
+prop 0 1005 string err 0 n 6 'Apple'
+prop 0 1010 bool err 0 1
+prop 0 1011 bool err 0 0
+prop 0 1026 bool err 0 0
+prop 0 1029 int32 err 0 1
+prop 0 1036 string err 0 n 22 'klepton/AVP-KLEPTON-0'
+prop 0 1037 string err 0 n 33 '{klepton}/input/hmd_profile.json'
+prop 0 2001 float err 0 0
+prop 0 2002 float err 0 90
+prop 0 2003 float err 0 0.064000003
+prop 0 2004 uint64 err 0 1
+prop 0 2026 float err 0 0
+prop 0 2074 string err 0 n 13 'oculus_touch'
+prop 0 6002 bool err 0 1
+prop 0 6003 bool err 0 0
+prop 0 6004 bool err 0 0
+prop 0 6005 bool err 0 1
+prop 0 6006 bool err 0 0
+prop 0 quiet: array err 4 n 0 buf0 120 x11000
+prop 0 quiet: bool err 4 x10992
+prop 0 quiet: float err 4 x10996
+prop 0 quiet: int32 err 4 x10999
+prop 0 quiet: matrix err 4 0000803f000000000000000000000000000000000000803f000000000000000000000000000000000000803f00000000 x11000
+prop 0 quiet: string err 4 buf0 0 x10992
+prop 0 quiet: uint64 err 4 x10999
+prop 1 1000 string err 0 n 7 'oculus'
+prop 1 1001 string err 0 n 32 'Oculus Quest2 (Left Controller)'
+prop 1 1002 string err 0 n 11 'SENSE-LEFT'
+prop 1 1003 string err 0 n 30 'oculus_quest2_controller_left'
+prop 1 1005 string err 0 n 7 'Oculus'
+prop 1 1010 bool err 0 1
+prop 1 1011 bool err 0 0
+prop 1 1012 float err 0 1
+prop 1 1026 bool err 0 0
+prop 1 1029 int32 err 0 2
+prop 1 1036 string err 0 n 34 'oculus/SENSE-LEFT_Controller_Left'
+prop 1 1037 string err 0 n 34 '{oculus}/input/touch_profile.json'
+prop 1 3001 uint64 err 0 30064771207
+prop 1 3002 int32 err 0 2
+prop 1 3003 int32 err 0 3
+prop 1 3004 int32 err 0 3
+prop 1 3005 int32 err 0 0
+prop 1 3006 int32 err 0 0
+prop 1 3007 int32 err 0 1
+prop 1 6002 bool err 0 0
+prop 1 6003 bool err 0 1
+prop 1 6004 bool err 0 0
+prop 1 6005 bool err 0 1
+prop 1 6006 bool err 0 0
+prop 1 7000 string err 0 n 13 'oculus_touch'
+prop 1 quiet: array err 4 n 0 buf0 120 x11000
+prop 1 quiet: bool err 4 x10992
+prop 1 quiet: float err 4 x10999
+prop 1 quiet: int32 err 4 x10993
+prop 1 quiet: matrix err 4 0000803f000000000000000000000000000000000000803f000000000000000000000000000000000000803f00000000 x11000
+prop 1 quiet: string err 4 buf0 0 x10992
+prop 1 quiet: uint64 err 4 x10999
+prop 2 1000 string err 0 n 7 'oculus'
+prop 2 1001 string err 0 n 33 'Oculus Quest2 (Right Controller)'
+prop 2 1002 string err 0 n 12 'SENSE-RIGHT'
+prop 2 1003 string err 0 n 31 'oculus_quest2_controller_right'
+prop 2 1005 string err 0 n 7 'Oculus'
+prop 2 1010 bool err 0 1
+prop 2 1011 bool err 0 0
+prop 2 1012 float err 0 1
+prop 2 1026 bool err 0 0
+prop 2 1029 int32 err 0 2
+prop 2 1036 string err 0 n 36 'oculus/SENSE-RIGHT_Controller_Right'
+prop 2 1037 string err 0 n 34 '{oculus}/input/touch_profile.json'
+prop 2 3001 uint64 err 0 30064771207
+prop 2 3002 int32 err 0 2
+prop 2 3003 int32 err 0 3
+prop 2 3004 int32 err 0 3
+prop 2 3005 int32 err 0 0
+prop 2 3006 int32 err 0 0
+prop 2 3007 int32 err 0 2
+prop 2 6002 bool err 0 0
+prop 2 6003 bool err 0 1
+prop 2 6004 bool err 0 0
+prop 2 6005 bool err 0 1
+prop 2 6006 bool err 0 0
+prop 2 7000 string err 0 n 13 'oculus_touch'
+prop 2 quiet: array err 4 n 0 buf0 120 x11000
+prop 2 quiet: bool err 4 x10992
+prop 2 quiet: float err 4 x10999
+prop 2 quiet: int32 err 4 x10993
+prop 2 quiet: matrix err 4 0000803f000000000000000000000000000000000000803f000000000000000000000000000000000000803f00000000 x11000
+prop 2 quiet: string err 4 buf0 0 x10992
+prop 2 quiet: uint64 err 4 x10999
+prop 3 1010 bool err 0 1
+prop 3 1011 bool err 0 0
+prop 3 1026 bool err 0 0
+prop 3 6002 bool err 0 0
+prop 3 6003 bool err 0 0
+prop 3 6004 bool err 0 0
+prop 3 6005 bool err 0 1
+prop 3 6006 bool err 0 0
+prop 3 quiet: array err 5 n 0 buf0 120 x11000
+prop 3 quiet: bool err 5 x10992
+prop 3 quiet: float err 5 x11000
+prop 3 quiet: int32 err 5 x11000
+prop 3 quiet: matrix err 5 0000803f000000000000000000000000000000000000803f000000000000000000000000000000000000803f00000000 x11000
+prop 3 quiet: string err 5 buf0 0 x11000
+prop 3 quiet: uint64 err 5 x11000
+prop 63 1010 bool err 0 1
+prop 63 1011 bool err 0 0
+prop 63 1026 bool err 0 0
+prop 63 6002 bool err 0 0
+prop 63 6003 bool err 0 0
+prop 63 6004 bool err 0 0
+prop 63 6005 bool err 0 1
+prop 63 6006 bool err 0 0
+prop 63 quiet: array err 5 n 0 buf0 120 x11000
+prop 63 quiet: bool err 5 x10992
+prop 63 quiet: float err 5 x11000
+prop 63 quiet: int32 err 5 x11000
+prop 63 quiet: matrix err 5 0000803f000000000000000000000000000000000000803f000000000000000000000000000000000000803f00000000 x11000
+prop 63 quiet: string err 5 buf0 0 x11000
+prop 63 quiet: uint64 err 5 x11000
+prop 64 1010 bool err 0 1
+prop 64 1011 bool err 0 0
+prop 64 1026 bool err 0 0
+prop 64 6002 bool err 0 0
+prop 64 6003 bool err 0 0
+prop 64 6004 bool err 0 0
+prop 64 6005 bool err 0 1
+prop 64 6006 bool err 0 0
+prop 64 quiet: array err 5 n 0 buf0 120 x11000
+prop 64 quiet: bool err 5 x10992
+prop 64 quiet: float err 5 x11000
+prop 64 quiet: int32 err 5 x11000
+prop 64 quiet: matrix err 5 0000803f000000000000000000000000000000000000803f000000000000000000000000000000000000803f00000000 x11000
+prop 64 quiet: string err 5 buf0 0 x11000
+prop 64 quiet: uint64 err 5 x11000
+prop 4294967295 1010 bool err 0 1
+prop 4294967295 1011 bool err 0 0
+prop 4294967295 1026 bool err 0 0
+prop 4294967295 6002 bool err 0 0
+prop 4294967295 6003 bool err 0 0
+prop 4294967295 6004 bool err 0 0
+prop 4294967295 6005 bool err 0 1
+prop 4294967295 6006 bool err 0 0
+prop 4294967295 quiet: array err 5 n 0 buf0 120 x11000
+prop 4294967295 quiet: bool err 5 x10992
+prop 4294967295 quiet: float err 5 x11000
+prop 4294967295 quiet: int32 err 5 x11000
+prop 4294967295 quiet: matrix err 5 0000803f000000000000000000000000000000000000803f000000000000000000000000000000000000803f00000000 x11000
+prop 4294967295 quiet: string err 5 buf0 0 x11000
+prop 4294967295 quiet: uint64 err 5 x11000
+small 0 1000 err 3 n 8 n0 8 6b6c6500
+small 0 1001 err 3 n 17 n0 17 41707000
+small 0 1002 err 3 n 14 n0 14 41565000
+small 0 7000 err 4 n 0 n0 0 00787878
+small 1 1000 err 3 n 7 n0 7 6f637500
+small 1 1001 err 3 n 32 n0 32 4f637500
+small 1 1002 err 3 n 11 n0 11 53454e00
+small 1 7000 err 3 n 13 n0 13 6f637500
+small 2 1000 err 3 n 7 n0 7 6f637500
+small 2 1001 err 3 n 33 n0 33 4f637500
+small 2 1002 err 3 n 12 n0 12 53454e00
+small 2 7000 err 3 n 13 n0 13 6f637500
+prop error name TrackedProp_BufferTooSmall
+device 0 class 1 connected 1 role 0 activity 1
+device 1 class 2 connected 1 role 1 activity 1
+device 2 class 2 connected 1 role 2 activity 1
+device 3 class 0 connected 0 role 0 activity 1
+device 4 class 0 connected 0 role 0 activity 1
+role 0 -> 4294967295
+role 1 -> 1
+role 2 -> 2
+role 3 -> 4294967295
+role 4 -> 4294967295
+role 5 -> 4294967295
+class 0: 0 devices, first 99
+class 1: 1 devices, first 0
+class 2: 2 devices, first 1
+class 3: 0 devices, first 99
+class 4: 0 devices, first 99
+class 5: 0 devices, first 99
+class 6: 0 devices, first 99
+state 0 ok 0 -
+state+pose 0 ok 0 - -
+state 1 ok 1 010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+state+pose 1 ok 1 020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 0000803f0000008000000000cba145be0000000099a16f3f9724b43e573a953f000000809724b4be99a16f3f1ecacabe000000000000000000000000000000000000000000000000c800000001010000
+state 2 ok 1 030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+state+pose 2 ok 1 040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 0000803f0000008000000000cba1453e0000000099a16f3f9724b43e573a953f000000809724b4be99a16f3f1ecacabe000000000000000000000000000000000000000000000000c800000001010000
+state 3 ok 0 -
+state+pose 3 ok 0 - -
+state short 0500000000000000abababababababababababababababababababababababababababababababababababababababababababababababababababab
+state 0 ok 0 -
+state+pose 0 ok 0 - -
+state 1 ok 1 06000000800000000000000080000000020000000000803e000000bf0000003f00000000000000000000000000000000000000000000000000000000
+state+pose 1 ok 1 07000000800000000000000080000000020000000000803e000000bf0000003f00000000000000000000000000000000000000000000000000000000 0000803f0000008000000000cba145be0000000099a16f3f9724b43e573a953f000000809724b4be99a16f3f1ecacabe000000000000000000000000000000000000000000000000c800000001010000
+state 2 ok 1 08000000800000000000000080000000020000000000803e000000bf0000003f00000000000000000000000000000000000000000000000000000000
+state+pose 2 ok 1 09000000800000000000000080000000020000000000803e000000bf0000003f00000000000000000000000000000000000000000000000000000000 0000803f0000008000000000cba1453e0000000099a16f3f9724b43e573a953f000000809724b4be99a16f3f1ecacabe000000000000000000000000000000000000000000000000c800000001010000
+state 3 ok 0 -
+state+pose 3 ok 0 - -
+state short 0a00000080000000abababababababababababababababababababababababababababababababababababababababababababababababababababab
+state 0 ok 0 -
+state+pose 0 ok 0 - -
+state 1 ok 1 0b00000006000000070000000600000007000000000080bf0000803f3333733f000000003333733f0000000000000000000000000000000000000000
+state+pose 1 ok 1 0c00000006000000070000000600000007000000000080bf0000803f3333733f000000003333733f0000000000000000000000000000000000000000 0000803f0000008000000000cba145be0000000099a16f3f9724b43e573a953f000000809724b4be99a16f3f1ecacabe000000000000000000000000000000000000000000000000c800000001010000
+state 2 ok 1 0d00000006000000070000000600000007000000000080bf0000803f3333733f000000003333733f0000000000000000000000000000000000000000
+state+pose 2 ok 1 0e00000006000000070000000600000007000000000080bf0000803f3333733f000000003333733f0000000000000000000000000000000000000000 0000803f0000008000000000cba1453e0000000099a16f3f9724b43e573a953f000000809724b4be99a16f3f1ecacabe000000000000000000000000000000000000000000000000c800000001010000
+state 3 ok 0 -
+state+pose 3 ok 0 - -
+state short 0f00000006000000abababababababababababababababababababababababababababababababababababababababababababababababababababab
+state 0 ok 0 -
+state+pose 0 ok 0 - -
+state 1 ok 1 1000000007000000060000000700000006000000000000000000000000000000000000009a99993e0000000000000000000000000000000000000000
+state+pose 1 ok 1 1100000007000000060000000700000006000000000000000000000000000000000000009a99993e0000000000000000000000000000000000000000 0000803f0000008000000000cba145be0000000099a16f3f9724b43e573a953f000000809724b4be99a16f3f1ecacabe000000000000000000000000000000000000000000000000c800000001010000
+state 2 ok 1 1200000007000000060000000700000006000000000000000000000000000000000000009a99993e0000000000000000000000000000000000000000
+state+pose 2 ok 1 1300000007000000060000000700000006000000000000000000000000000000000000009a99993e0000000000000000000000000000000000000000 0000803f0000008000000000cba1453e0000000099a16f3f9724b43e573a953f000000809724b4be99a16f3f1ecacabe000000000000000000000000000000000000000000000000c800000001010000
+state 3 ok 0 -
+state+pose 3 ok 0 - -
+state short 1400000007000000abababababababababababababababababababababababababababababababababababababababababababababababababababab
+state 0 ok 0 -
+state+pose 0 ok 0 - -
+state 1 ok 1 15000000000000000000000002000000060000006f12833a000000000ad7233c00000000000000000000000000000000000000000000000000000000
+state+pose 1 ok 1 16000000000000000000000002000000060000006f12833a000000000ad7233c00000000000000000000000000000000000000000000000000000000 0000803f0000008000000000cba145be0000000099a16f3f9724b43e573a953f000000809724b4be99a16f3f1ecacabe000000000000000000000000000000000000000000000000c800000001010000
+state 2 ok 1 17000000000000000000000002000000060000006f12833a000000000ad7233c00000000000000000000000000000000000000000000000000000000
+state+pose 2 ok 1 18000000000000000000000002000000060000006f12833a000000000ad7233c00000000000000000000000000000000000000000000000000000000 0000803f0000008000000000cba1453e0000000099a16f3f9724b43e573a953f000000809724b4be99a16f3f1ecacabe000000000000000000000000000000000000000000000000c800000001010000
+state 3 ok 0 -
+state+pose 3 ok 0 - -
+state short 1900000000000000abababababababababababababababababababababababababababababababababababababababababababababababababababab
+pulse 0 0: counts 0 0 amp 0 0 freq 0 0 secs 0 0
+pulse 0 1: counts 0 0 amp 0 0 freq 0 0 secs 0 0
+pulse 0 500: counts 0 0 amp 0 0 freq 0 0 secs 0 0
+pulse 0 2000: counts 0 0 amp 0 0 freq 0 0 secs 0 0
+pulse 0 3999: counts 0 0 amp 0 0 freq 0 0 secs 0 0
+pulse 0 4000: counts 0 0 amp 0 0 freq 0 0 secs 0 0
+pulse 0 65535: counts 0 0 amp 0 0 freq 0 0 secs 0 0
+pulse 1 0: counts 1 0 amp 0 0 freq 0 0 secs 0 0
+pulse 1 1: counts 2 0 amp 0.000250062527 0 freq 0 0 secs 9.99999997e-07 0
+pulse 1 500: counts 3 0 amp 0.125031263 0 freq 0 0 secs 0.000500000024 0
+pulse 1 2000: counts 4 0 amp 0.500125051 0 freq 0 0 secs 0.00200000009 0
+pulse 1 3999: counts 5 0 amp 1 0 freq 0 0 secs 0.00399899995 0
+pulse 1 4000: counts 6 0 amp 1 0 freq 0 0 secs 0.00400000019 0
+pulse 1 65535: counts 7 0 amp 1 0 freq 0 0 secs 0.0655350015 0
+pulse 2 0: counts 7 1 amp 1 0 freq 0 0 secs 0.0655350015 0
+pulse 2 1: counts 7 2 amp 1 0.000250062527 freq 0 0 secs 0.0655350015 9.99999997e-07
+pulse 2 500: counts 7 3 amp 1 0.125031263 freq 0 0 secs 0.0655350015 0.000500000024
+pulse 2 2000: counts 7 4 amp 1 0.500125051 freq 0 0 secs 0.0655350015 0.00200000009
+pulse 2 3999: counts 7 5 amp 1 1 freq 0 0 secs 0.0655350015 0.00399899995
+pulse 2 4000: counts 7 6 amp 1 1 freq 0 0 secs 0.0655350015 0.00400000019
+pulse 2 65535: counts 7 7 amp 1 1 freq 0 0 secs 0.0655350015 0.0655350015
+pulse 3 0: counts 7 7 amp 1 1 freq 0 0 secs 0.0655350015 0.0655350015
+pulse 3 1: counts 7 7 amp 1 1 freq 0 0 secs 0.0655350015 0.0655350015
+pulse 3 500: counts 7 7 amp 1 1 freq 0 0 secs 0.0655350015 0.0655350015
+pulse 3 2000: counts 7 7 amp 1 1 freq 0 0 secs 0.0655350015 0.0655350015
+pulse 3 3999: counts 7 7 amp 1 1 freq 0 0 secs 0.0655350015 0.0655350015
+pulse 3 4000: counts 7 7 amp 1 1 freq 0 0 secs 0.0655350015 0.0655350015
+pulse 3 65535: counts 7 7 amp 1 1 freq 0 0 secs 0.0655350015 0.0655350015
+pulse IVRSystem_019 left 1234: count 8 amp 0.30857715 secs 0.00123399997
+app key (64): err 0 'steam.app.546560'
+app key (10): err 0 'steam.app'
+app key (1): err 0 ''
+app key (null): err 0
+scene state 3
+keyboard overlay create 0
+ShowKeyboard 1 log '[openvr] NOT IMPLEMENTED: IVROverlay::ShowKeyboard (returning zero)'
+ShowKeyboardForOverlay 1 log '[openvr] NOT IMPLEMENTED: IVROverlay::ShowKeyboardForOverlay (returning zero)'
+GetKeyboardText 0 78787878787878787878787878787878 log '[openvr] NOT IMPLEMENTED: IVROverlay::GetKeyboardText (returning zero)'
+HideKeyboard log '[openvr] NOT IMPLEMENTED: IVROverlay::HideKeyboard (returning zero)'
+overlay event 0
+events after keyboard: 0
+ShowKeyboard 1 log ''
+ShowKeyboardForOverlay 1 log ''
+GetKeyboardText 0 78787878787878787878787878787878 log ''
+HideKeyboard log ''
+overlay event 0
+events after keyboard: 0
+016 ShowKeyboard 1 log '[openvr] NOT IMPLEMENTED: IVROverlay::ShowKeyboard__v022 (returning zero)'
+016 ShowKeyboardForOverlay 1 log '[openvr] NOT IMPLEMENTED: IVROverlay::ShowKeyboardForOverlay__v022 (returning zero)'
+016 GetKeyboardText 0 78787878787878787878787878787878 log ''
+016 HideKeyboard log ''
+016 IsDashboardVisible 0
+016 overlay event 0
+events after 016 keyboard: 0
+016 ShowKeyboard 1 log ''
+016 ShowKeyboardForOverlay 1 log ''
+016 GetKeyboardText 0 78787878787878787878787878787878 log ''
+016 HideKeyboard log ''
+016 IsDashboardVisible 0
+016 overlay event 0
+events after 016 keyboard: 0
+006 ShowKeyboard 1 log '[openvr] NOT IMPLEMENTED: IVROverlay::ShowKeyboard__v006 (returning zero)'
+006 ShowKeyboardForOverlay 1 log '[openvr] NOT IMPLEMENTED: IVROverlay::ShowKeyboardForOverlay__v006 (returning zero)'
+006 overlay event 0 log '[openvr] NOT IMPLEMENTED: IVROverlay::PollNextOverlayEvent__v008 (returning zero)'
+009 event 0 log '[openvr] NOT IMPLEMENTED: IVRSystem::PollNextEvent__v010 (returning zero)'
+009 event+pose 0 log '[openvr] NOT IMPLEMENTED: IVRSystem::PollNextEventWithPose__v010 (returning zero)'
+007 event+pose 0 log '[openvr] NOT IMPLEMENTED: IVRSystem::PollNextEventWithPose__v007 (returning zero)'
+events after 006 keyboard: 0
+006 ShowKeyboard 1 log ''
+006 ShowKeyboardForOverlay 1 log ''
+006 overlay event 0 log ''
+009 event 0 log ''
+009 event+pose 0 log ''
+007 event+pose 0 log ''
+events after 006 keyboard: 0
+keyboard overlay destroy 0
+focus: input 1 pause 0 reduce 0 drawing 0 dashboard 0 render 1
+AcknowledgeQuit_Exiting log ''
+019 input 1 pause 0
+019 AcknowledgeQuit_Exiting log ''
+019 AcknowledgeQuit_UserPrompt log '[openvr] NOT IMPLEMENTED: IVRSystem::AcknowledgeQuit_UserPrompt (returning zero)'
+015 capture 1
+015 captured by another 0 log '[openvr] VR_GetGenericInterface(IVRSystem_015): 44 slots, as of SDK v1.0.7'
+events after focus: 0
+focus: input 1 pause 0 reduce 0 drawing 0 dashboard 0 render 1
+AcknowledgeQuit_Exiting log ''
+019 input 1 pause 0
+019 AcknowledgeQuit_Exiting log ''
+019 AcknowledgeQuit_UserPrompt log ''
+015 capture 1
+015 captured by another 0 log ''
+events after focus: 0
+event after seated reset: type 804 device 0 age 0 data 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+events after seated reset: 1
+rate at 10 fps frame 9: display 20 Hz err 0; timing 1 presents 9 dropped 8 interval 100
+rate at 10 fps frame 19: display 20 Hz err 0; timing 1 presents 9 dropped 8 interval 100
+rate at 10 fps frame 29: display 20 Hz err 0; timing 1 presents 9 dropped 8 interval 100
+rate at 10 fps frame 39: display 20 Hz err 0; timing 1 presents 9 dropped 8 interval 100
+rate at 45 fps frame 9: display 33 Hz err 0; timing 1 presents 2 dropped 1 interval 22.2222214
+rate at 45 fps frame 19: display 41 Hz err 0; timing 1 presents 2 dropped 1 interval 22.2222214
+rate at 45 fps frame 29: display 44 Hz err 0; timing 1 presents 2 dropped 1 interval 22.2222214
+rate at 45 fps frame 39: display 44 Hz err 0; timing 1 presents 2 dropped 1 interval 22.2222214
+rate at 200 fps frame 9: display 90 Hz err 0; timing 1 presents 1 dropped 0 interval 5
+rate at 200 fps frame 19: display 90 Hz err 0; timing 1 presents 1 dropped 0 interval 5
+rate at 200 fps frame 29: display 90 Hz err 0; timing 1 presents 1 dropped 0 interval 5
+rate at 200 fps frame 39: display 90 Hz err 0; timing 1 presents 1 dropped 0 interval 5
+rate at 15 fps frame 9: display 79 Hz err 0; timing 1 presents 6 dropped 5 interval 66.6666641
+rate at 15 fps frame 19: display 37 Hz err 0; timing 1 presents 6 dropped 5 interval 66.6666641
+rate at 15 fps frame 29: display 23 Hz err 0; timing 1 presents 6 dropped 5 interval 66.6666641
+rate at 15 fps frame 39: display 20 Hz err 0; timing 1 presents 6 dropped 5 interval 66.6666641
+rate at 25 fps frame 9: display 22 Hz err 0; timing 1 presents 4 dropped 3 interval 40
+rate at 25 fps frame 19: display 24 Hz err 0; timing 1 presents 4 dropped 3 interval 40
+rate at 25 fps frame 29: display 24 Hz err 0; timing 1 presents 4 dropped 3 interval 40
+rate at 25 fps frame 39: display 24 Hz err 0; timing 1 presents 4 dropped 3 interval 40
+rate at 8 fps frame 9: display 20 Hz err 0; timing 1 presents 11 dropped 10 interval 125
+rate at 8 fps frame 19: display 20 Hz err 0; timing 1 presents 11 dropped 10 interval 125
+rate at 8 fps frame 29: display 20 Hz err 0; timing 1 presents 11 dropped 10 interval 125
+rate at 8 fps frame 39: display 20 Hz err 0; timing 1 presents 11 dropped 10 interval 125
+rate at 90 fps frame 9: display 61 Hz err 0; timing 1 presents 1 dropped 0 interval 11.1111107
+rate at 90 fps frame 19: display 80 Hz err 0; timing 1 presents 1 dropped 0 interval 11.1111107
+rate at 90 fps frame 29: display 87 Hz err 0; timing 1 presents 1 dropped 0 interval 11.1111107
+rate at 90 fps frame 39: display 89 Hz err 0; timing 1 presents 1 dropped 0 interval 11.1111107
+rate at 19.5 fps frame 9: display 44 Hz err 0; timing 1 presents 5 dropped 4 interval 51.2820511
+rate at 19.5 fps frame 19: display 28 Hz err 0; timing 1 presents 5 dropped 4 interval 51.2820511
+rate at 19.5 fps frame 29: display 22 Hz err 0; timing 1 presents 5 dropped 4 interval 51.2820511
+rate at 19.5 fps frame 39: display 21 Hz err 0; timing 1 presents 5 dropped 4 interval 51.2820511
+vsync 1
+vsync since 0.00222222228 count 999998
+submit 0 0 stages 1
+submit d3d11 105
+events at the end: 0
+runtime 2.15.6-klepton

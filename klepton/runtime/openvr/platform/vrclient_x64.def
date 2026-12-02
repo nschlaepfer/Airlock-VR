@@ -1,0 +1,4 @@
+; vrclient_x64.dll's exports: openvr_api.dll looks up VRClientCoreFactory by name, and nothing else.
+LIBRARY vrclient_x64.dll
+EXPORTS
+    VRClientCoreFactory
