@@ -1,8 +1,12 @@
 # Airlock
 
-Airlock runs **Half-Life: Alyx** on Apple Vision Pro. A Mac prepares the ARM64 Linux build from your own Steam copy and signs it for visionOS. The headset renders the game and reads either your hands or a pair of PS VR2 Sense controllers.
+Airlock is an open-source compatibility layer for VR games on Apple Vision Pro. Think of how CrossOver lets you run Windows apps on a Mac. Airlock aims to let you pick a VR game you already own and play it directly on visionOS. Its runtime connects the graphics, headset tracking, and input a game expects to the headset’s display, sensors, and controls.
+
+**Half-Life: Alyx is the first playable game.** Fallout 4 VR is the first Windows VR title under development. The aim is to support VR games across engines and runtimes, so work on one title can help the next. Have another game in mind? [Propose a game or report a compatibility result](https://github.com/nschlaepfer/Airlock-VR/issues).
 
 ## Half-Life: Alyx with hand tracking
+
+A Mac prepares the ARM64 Linux build from your Steam copy of Alyx and signs it for visionOS. The headset renders the game and reads your hands or a pair of PS VR2 Sense controllers.
 
 In a hand-enabled build, choose **Hands**, **Controllers**, or **Auto** before pressing **Play**. Auto uses Sense controllers when both are connected and falls back to hands. That choice lasts for the session.
 
@@ -33,6 +37,12 @@ python3 engine/glovebox.py install
 ```
 
 The historically named `GLOVEBOX_HANDS_ONLY` switch includes hand tracking in the build. You can still choose controllers at Play. The headset launcher signs in to Steam for the rest of the game content and Steam Cloud saves. [Build engine](engine/glovebox.py) · [Steam client and launcher](launcher/README.md) · [How the runtime works](docs/HOW-IT-WORKS.md)
+
+## Contributing
+
+Players can help by reporting how far a game gets. Reaching the menu, finding a gesture that fails, or confirming that a save reloads are all useful results. Include the game, the Airlock revision, what you played on, and what happened. [Open an Airlock issue](https://github.com/nschlaepfer/Airlock-VR/issues/new)
+
+Code and documentation changes are welcome through pull requests from a fork to `main`. The guide points to the game profiles, launcher, and VR runtime and explains what to include with a patch. [Contributing to Airlock](CONTRIBUTING.md)
 
 ## Credits and licensing
 
